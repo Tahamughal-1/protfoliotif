@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Taha Imran</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+        
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .heading-font { font-family: 'Space Grotesk', sans-serif; }
+
+        .tech-banner {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0f172a 100%),
+                        radial-gradient(circle at 30% 20%, rgba(0, 240, 255, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(192, 38, 211, 0.15) 0%, transparent 50%);
+            background-size: cover;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tech-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                linear-gradient(rgba(0, 240, 255, 0.08) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 240, 255, 0.08) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 25s linear infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes gridMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 100px 100px; }
+        }
+
+        .tech-banner::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(transparent, rgba(10,10,10,0.7));
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-zinc-950/80 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center font-bold text-xl">TI</div>
+                <span class="heading-font text-2xl font-semibold tracking-tighter">TAHA IMRAN</span>
+            </a>
+            <div class="flex items-center gap-8 text-sm font-medium">
+                <a href="Protfolio for SMM.html" class="hover:text-cyan-400">Home</a>
+                <a href="about.html" class="text-cyan-400 font-semibold">About</a>
+                <a href="index.html#projects" class="hover:text-cyan-400">Projects</a>
+                <a href="index.html#contact" class="hover:text-cyan-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tech Banner Hero -->
+    <section class="tech-banner min-h-screen flex items-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-6xl md:text-7xl font-bold heading-font tracking-tighter leading-tight neon-text">
+                    About Me
+                </h1>
+                <p class="mt-6 text-2xl text-zinc-300">
+                    Empowering Brands to Scale Through Strategic Digital Marketing &amp; Modern Web Solutions
+                </p>
+                
+                <div class="mt-10 flex items-center gap-4 text-sm">
+                    <div class="px-5 py-2 bg-white/10 backdrop-blur rounded-full border border-cyan-400/30">📍 Lahore, Pakistan</div>
+                    <div class="px-5 py-2 bg-white/10 backdrop-blur rounded-full border border-purple-400/30">3+ Years Experience</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Tech Elements -->
+        <div class="absolute bottom-12 right-12 hidden lg:block text-right">
+            <div class="text-cyan-400 text-sm tracking-widest">HTML • CSS • JS • META ADS • SEO</div>
+        </div>
+    </section>
+
+    <!-- Rest of the content remains same as before -->
+    <section class="py-20 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 prose prose-invert prose-lg">
+            
+            <h2 class="text-4xl heading-font font-semibold mb-8">Hello! I'm Taha Imran</h2>
+            <p class="text-zinc-300 leading-relaxed text-lg">
+                Hello! I am Taha Imran, a results-driven Digital Marketer, Social Media Executive, and Frontend Developer based in Lahore, Pakistan. With over 3 years of hands-on experience in lead generation, paid advertising, and high-impact social media management, I bridge the gap between creative storytelling and analytical performance. My core expertise lies in crafting full-funnel marketing strategies that don't just generate vanity metrics, but drive tangible business growth, qualified leads, and high-ROI conversions for clients across the UK, US, and local Pakistani markets.
+            </p>
+            <p class="text-zinc-300 leading-relaxed text-lg">
+                My core expertise lies in crafting full-funnel marketing strategies that don't just generate vanity metrics, 
+                but drive tangible business growth, qualified leads, and high-ROI conversions for clients across the UK, US, and local Pakistani markets.
+            </p>
+
+            <h2 class="text-4xl heading-font font-semibold mt-16 mb-8">My Journey & Professional Evolution</h2>
+            
+            <div class="space-y-10">
+                <div>
+                    <h3 class="text-cyan-400 font-semibold text-xl">Driving Enterprise Digital Growth</h3>
+                    <p class="text-zinc-300">At <strong>Solution Givers Ltd.</strong>, I served as a Social Media Executive, where I took complete ownership of multi-platform content lifecycles—creating, scheduling, and publishing daily high-quality content while maintaining strict brand consistency. I directly boosted community trust and follower relationships by managing active audience engagement across DMs and comments, while continuously analyzing performance metrics to refine monthly strategies.</p>
+                </div>
+                <div>
+                    <h3 class="text-cyan-400 font-semibold text-xl">Executing High-ROI International Campaigns</h3>
+                    <p class="text-zinc-300">During my tenure at <strong>Najeeb and Sons</strong>, I specialized as a Digital Marketer focusing on international markets (US & UK). I planned and executed comprehensive, full-funnel digital marketing campaigns across Meta and Google Ads. By leveraging precise audience targeting, relentless A/B testing, and strict budget control, I consistently maximized ROI and delivered highly qualified leads.</p>
+                </div>
+                <div>
+                    <h3 class="text-cyan-400 font-semibold text-xl">Strategic Brand Scaling</h3>
+                    <p class="text-zinc-300">As the Social Media Manager for <strong>Miraj Lighting</strong>I led comprehensive digital strategies from the ground up. This involved in-depth audience research, trend analysis, and building structured content calendars that significantly accelerated organic reach, engagement rates, and follower loyalty.</p>
+                </div>
+            </div>
+<h2 class="text-4xl heading-font font-semibold mt-16 mb-8">A Cross-Disciplinary Skillset</h2>
+            <p class="text-zinc-300 leading-relaxed">
+                What sets me apart from traditional marketers is my multi-disciplinary technical edge. Alongside my background in Information Technology (Government College of Science, Lahore), I possess strong capabilities in Frontend Development (HTML, CSS, JavaScript) and landing page optimization. This unique blend of skills allows me to look at digital marketing through a technical lens. I don't just build scroll-stopping ad creatives and high-converting Meta funnels; I can also jump into the code to optimize the very landing pages where that traffic lands, ensuring the absolute maximum conversion rate and zero wasted ad spend.<br> Additionally, as a YouTube SEO Expert, I implement advanced search optimization, keyword strategies, and channel management techniques to unlock sustainable organic video traffic.
+            </p>
+            <p class="text-zinc-300 leading-relaxed">
+                This unique blend allows me to optimize not just the ads, but the entire customer journey — from click to conversion.
+            </p>
+            <h2 class="text-4xl heading-font font-semibold mt-16 mb-8">Core Competencies</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-zinc-300">
+                <ul class="space-y-4">
+                    <li>• Paid Advertising & Lead Gen (Meta, Google, TikTok)</li>
+                    <li>• Social Media Management & Content Strategy</li>
+                    <li>• YouTube SEO & Channel Growth</li>
+                    <li>• Data Analytics & Performance Reporting</li>
+                </ul>
+                <ul class="space-y-4">
+                    <li>• Creative Ad Design & Psychology</li>
+                    <li>• Frontend Development (HTML, CSS, JS)</li>
+                    <li>• Landing Page Optimization</li>
+                    <li>• Full-Funnel Marketing Strategy</li>
+                </ul>
+            </div>
+
+            <div class="mt-20 text-center">
+                <h2 class="text-3xl heading-font font-semibold mb-6">Let’s Build Something Great Together</h2>
+                <a href="index.html#contact" 
+                   class="inline-block mt-10 px-10 py-5 bg-gradient-to-r from-cyan-400 to-purple-600 rounded-3xl font-semibold text-lg">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/10 text-center text-sm text-zinc-500">
+        <a href="Protfolio for SMM.html" class="hover:text-cyan-400">← Back to Portfolio</a>
+    </footer>
+
+</body>
+</html>
